@@ -1,0 +1,85 @@
+---
+import { nan } from 'astro:schema';
+
+interface Boost {
+    stat: string;
+    value: string;
+}
+
+interface Props {
+    name: string;
+    rarity: string;
+    chance: string;
+    boosts: Boost[];
+    icon?: string;
+}
+
+const { name, rarity, chance, boosts, icon } = Astro.props;
+const slug = (s: string) => s.toLowerCase().replace(/\s+/g, '-');
+const petFile = name.toLowerCase().replace(/\+/g, '');
+const src = icon ?? `/images/pets/${petFile}.png`;
+---
+
+<div class="pet-card">
+    <img class="pet" src={src} alt={name} loading="lazy" />
+    <strong class="name">{name}</strong>
+    <span class="rarity">{rarity}</span>
+    <span class="chance">{rarity}</span>
+    <ul class="boosts">
+        {boosts.map((b) => (
+            <li title={b.stat}>
+                <img src={`/images/stats/${slug(b.stat)}.png`} alt={b.stat} />
+                <span>{b.value}</span>
+            </li>
+        ))}
+    </ul>
+</div>
+
+<style>
+    .pet-card {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.25rem;
+        padding: 0.75rem;
+        text-align: center;
+        border: 1px solid var(--sl-color-hairline);
+        border-radius: 0.5rem;
+        background: var(--sl-color-gray-6);
+    }
+    .pet img {
+        width: 96px;
+        height: 96px;
+        object-fit: contain;
+        margin: 0;
+    }
+    .name { color: var(--sl-color-white)}
+    .rarity { font-size: var(--sl-text-sm); color: var(--sl-color-text-accent); }
+    .chance { font-size: var(--sl-text-sm); color: var(--sl-color-gray-3); }
+    .boosts {
+        list-style: none;
+        padding: 0;
+        margin: 0.5rem 0 0;
+        width: 100%;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 0.25rem;
+    }
+    .boosts li {
+        display: flex;
+        align-items: center;
+        gap: 0.25rem;
+        margin: 0;
+        padding: 0.125rem 0.375rem;
+        border-radius: 0.25rem;
+        background: var(--sl-color-black);
+        font-size: var(--sl-text-xs);
+        color: var(--sl-color-gray-2);
+    }
+    .boosts li img {
+        width: 16px;
+        height: 16px;
+        margin: 0;
+        flex-shrink: 0;
+    }
+</style>

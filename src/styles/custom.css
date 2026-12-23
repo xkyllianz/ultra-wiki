@@ -1,0 +1,6 @@
+.s1-markdown-content table img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    margin: 0;
+}

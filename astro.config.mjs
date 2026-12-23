@@ -6,13 +6,12 @@ import starlight from '@astrojs/starlight';
 export default defineConfig({
 	integrations: [
 		starlight({
-			title: 'My Docs',
+			title: 'Ultra',
 			tableOfContents: false,
+			customCss: ['./src/styles/custom.css'],
 			sidebar: [
-				{
-					label: 'Guides',
-					items: [{ autogenerate: { directory: 'guides' } }],
-				},
+				{ slug: 'crystals' },
+				{ slug: 'worlds' },
 			],
 		}),
 	],
