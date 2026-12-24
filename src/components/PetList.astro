@@ -1,0 +1,31 @@
+---
+import PetGrid from "./PetGrid.astro";
+import PetCard from "./PetCard.astro";
+import StatToggle from "./StatToggle.astro";
+import pets from '../data/pets.json';
+interface Props {
+    crystal: string;
+}
+
+interface Pet {
+    name: string;
+    rarity?: string;
+    chance?: string;
+    icon?: string;
+    boosts: Record<string, string>;
+}
+
+const { crystal } = Astro.props;
+const list = (pets as unknown as Record<string, Pet[]>)[crystal];
+if (!list) throw new Error(`No pets for "${crystal}" in pets.json`);
+---
+
+<StatToggle />
+<PetGrid>
+    {list.map((pet) => (
+        <PetCard 
+            {...pet}
+            boosts={Object.entries(pet.boosts).map(([stat, value]) => ({ stat, value }))}
+        />
+    ))}
+</PetGrid>

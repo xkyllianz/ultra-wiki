@@ -5,13 +5,12 @@ sidebar:
     hidden: true
 ---
 
-import PetGrid from '../../../components/PetGrid.astro';
-import PetCard from '../../../components/PetCard.astro';
+import PetList from '../../../components/PetList.astro';
 
 <img
     src="/images/crystals/Crystal.png"
     alt="Crystal"
-    width="240"
+    width="210"
     style={{ float: 'right', margin: '0 0 1rem 1.5rem' }}
 />
 
@@ -19,3 +18,5 @@ It is found in the **Main World** and costs **25 Diamonds**.
 
 ### Pets
 
+
+<PetList crystal="crystal" />

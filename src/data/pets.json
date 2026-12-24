@@ -1,0 +1,103 @@
+{
+    "cosmic-crystal": [
+        {"name": "Starlight Cat", "rarity": "Exclusive", "chance": "35% chance", "boosts": {"Muscle": "+5%",  "Coins": "+5%", "Diamonds": "+5%", "Health": "+5%", "Damage": "+5%", "Fame": "+5%", "Bloodline": "+5%"}},
+        {"name": "Nebula Bunny", "rarity": "Exclusive", "chance": "25% chance", "boosts": {"Muscle": "+11%", "Coins": "+11%", "Diamonds": "+11%", "Health": "+11%", "Damage": "+11%", "Fame": "+11%", "Bloodline": "+11%"}},
+        {"name": "Comet Stag", "rarity": "Exclusive", "chance": "18% chance", "boosts": {"Muscle": "+19%", "Coins": "+19%", "Diamonds": "+19%", "Health": "+19%", "Damage": "+19%", "Fame": "+19%", "Bloodline": "+19%"}},
+        {"name": "Cosmo Bear", "rarity": "Exclusive", "chance": "14% chance", "boosts": {"Muscle": "+26%", "Coins": "+26%", "Diamonds": "+26%", "Health": "+26%", "Damage": "+26%", "Fame": "+26%", "Bloodline": "+26%"}},
+        {"name": "Eclipse Wolf", "rarity": "Exclusive", "chance": "7% chance", "boosts": {"Muscle": "+34%", "Coins": "+34%", "Diamonds": "+34%", "Health": "+34%", "Damage": "+34%", "Fame": "+34%", "Bloodline": "+34%"}},
+        {"name": "Void Dragon", "rarity": "Exclusive", "chance": "1% chance", "boosts": {"Muscle": "+49%", "Coins":"+49%", "Diamonds": "+49%", "Health": "+49%", "Damage": "+49%", "Fame": "+49%", "Bloodline": "+49%"}}
+    ],
+    "crystal": [
+        {"name": "Dog", "rarity": "Common", "chance": "40% chance", "boosts": {"Diamonds": "+1.8%"}},
+        {"name": "Cat", "rarity": "Rare", "chance": "30% chance", "boosts": {"Diamonds": "+2.8%", "Health": "+2.3%"}},
+        {"name": "Bunny", "rarity": "Epic", "chance": "17% chance", "boosts": {"Coins": "+3.4%", "Diamonds": "+4.1%", "Health": "+3.4%"}},
+        {"name": "Bear", "rarity": "Legendary", "chance": "8% chance", "boosts": {"Muscle": "+4.9%", "Diamonds": "+5.9%", "Health": "+4.9%", "Damage": "+4.9%"}},
+        {"name": "Mouse", "rarity": "Mythic", "chance": "4% chance", "boosts": {"Coins": "+6.9%", "Diamonds": "+8.3%", "Health": "+6.9%", "Damage": "+6.9%"}},
+        {"name": "Deer", "rarity": "Nova", "chance": "1% chance", "boosts": {"Muscle": "+10%", "Diamonds": "+12%", "Health": "+10%", "Damage": "+10%"}}
+    ],
+    "blue-crystal": [
+        {"name": "Monkey", "rarity": "Common", "chance": "42% chance", "boosts": {"Diamonds": "+3%"}},
+        {"name": "Wolf", "rarity": "Rare", "chance": "29% chance", "boosts": {"Muscle": "+3.7%", "Diamonds": "+4.4%", "Health": "+3.7%"}},
+        {"name": "Sand Dragon", "rarity": "Epic", "chance": "17% chance", "boosts": {"Coins": "+5.4%", "Diamonds": "+6.5%", "Health": "+5.4%"}},
+        {"name": "Snake", "rarity": "Legendary", "chance": "8% chance", "boosts": {"Muscle": "+7.9%", "Diamonds": "+9.5%", "Health": "+7.9%", "Damage": "+7.9%"}},
+        {"name": "Magma Snake", "rarity": "Mythic", "chance": "3.3% chance", "boosts": {"Coins": "+11%", "Diamonds": "+13%", "Health": "+11%", "Damage": "+11%"}},
+        {"name": "Ice Snake", "rarity": "Nova", "chance": "1% chance", "boosts": {"Muscle": "+16%", "Diamonds": "+19%", "Health": "+16%", "Damage": "+16%"}}
+    ],
+    "lava-crystal": [
+        {"name": "Astral Fox", "rarity": "Common", "chance": "44% chance", "boosts": {"Coins": "+3.9%", "Diamonds": "+4.7%"}},
+        {"name": "Lunar Eagle", "rarity": "Rare", "chance": "29% chance", "boosts": {"Muscle": "+5.9%", "Diamonds": "+7.1%", "Health": "+5.9%"}},
+        {"name": "Ice Dragon", "rarity": "Epic", "chance": "16% chance", "boosts": {"Coins": "+8.7%", "Diamonds": "+10%", "Health": "+8.7%"}},
+        {"name": "Dragon", "rarity": "Legendary", "chance": "7.5% chance", "boosts": {"Muscle": "+13%", "Diamonds": "+15%", "Health": "+13%", "Damage": "+13%"}},
+        {"name": "Lunar Wolf", "rarity": "Mythic", "chance": "3% chance", "boosts": {"Coins": "+18%", "Diamonds": "+21%", "Health": "+18%", "Damage": "+18%"}},
+        {"name": "Fire Tiger", "rarity": "Nova", "chance": "0.5% chance", "boosts": {"Muscle": "+26%", "Coins":"+26%", "Diamonds": "+31%", "Health": "+26%", "Damage": "+26%"}},
+        {"name": "Celestial Phoenix", "rarity": "Secret", "chance": "0.05% chance", "boosts": {"Muscle": "+79%", "Coins":"+79%", "Diamonds": "+95%", "Health": "+79%", "Damage": "+79%", "Fame": "+47%"}}
+    ],
+    "ruby-crystal": [
+        {"name": "Acuatic Snake", "rarity": "Common", "chance": "46% chance", "boosts": {"Coins": "+6.3%", "Diamonds": "+7.6%", "Health": "+6.3%"}},
+        {"name": "Electric Eagle", "rarity": "Rare", "chance": "28% chance", "boosts": {"Muscle": "+9.5%", "Diamonds": "+11%", "Health": "+9.5%", "Damage": "+9.5%"}},
+        {"name": "Crystal Spider", "rarity": "Epic", "chance": "16% chance", "boosts": {"Coins": "+14%", "Diamonds": "+17%", "Health": "+14%", "Damage": "+14%"}},
+        {"name": "Toxic Scorpion", "rarity": "Legendary", "chance": "7% chance", "boosts": {"Muscle": "+20%", "Diamonds": "+24%", "Health": "+20%", "Damage": "+20%", "Fame": "+12%"}},
+        {"name": "Shadow Cat", "rarity": "Mythic", "chance": "2.65% chance", "boosts": {"Muscle": "+28%", "Coins": "+28%", "Diamonds": "+34%", "Health": "+28%", "Damage": "+28%", "Fame": "+17%"}},
+        {"name": "Electric Dragon", "rarity": "Nova", "chance": "0.35% chance", "boosts": {"Muscle": "+41%", "Coins":"+41%", "Diamonds": "+49%", "Health": "+41%", "Damage": "+41%", "Fame": "+25%"}},
+        {"name": "Hydra", "rarity": "Secret", "chance": "0.04% chance", "boosts": {"Muscle": "+126%", "Coins":"+126%", "Diamonds": "+151%", "Health": "+126%", "Damage": "+126%", "Fame": "+76%", "Bloodline": "+63%"}}
+    ],
+    "emerald-crystal": [
+        {"name": "Ancient Turtle", "rarity": "Common", "chance": "48% chance", "boosts": {"Coins": "+10%", "Diamonds": "+12%", "Health": "+10%"}},
+        {"name": "Storm Wolf", "rarity": "Rare", "chance": "28% chance", "boosts": {"Muscle": "+15%", "Diamonds": "+18%", "Health": "+15%", "Damage": "+15%"}},
+        {"name": "Crystal Tiger", "rarity": "Epic", "chance": "15% chance", "boosts": {"Coins": "+22%", "Diamonds": "+27%", "Health": "+22%", "Damage": "+22%"}},
+        {"name": "Tempest Gryphon", "rarity": "Legendary", "chance": "6.5% chance", "boosts": {"Muscle": "+32%", "Coins": "+32%", "Diamonds": "+39%", "Health": "+32%", "Damage": "+32%", "Fame": "+19%"}},
+        {"name": "Fire Pegasus", "rarity": "Mythic", "chance": "2.25% chance", "boosts": {"Muscle": "+45%", "Coins": "+45%", "Diamonds": "+54%", "Health": "+45%", "Damage": "+45%", "Fame": "+27%"}},
+        {"name": "Lava Scorpion", "rarity": "Nova", "chance": "0.25% chance", "boosts": {"Muscle": "+66%", "Coins":"+66%", "Diamonds": "+79%", "Health": "+66%", "Damage": "+66%", "Fame": "+39%"}},
+        {"name": "Omega Dragon", "rarity": "Secret", "chance": "0.03% chance", "boosts": {"Muscle": "+202%", "Coins":"+202%", "Diamonds": "+242%", "Health": "+202%", "Damage": "+202%", "Fame": "+121%", "Bloodline": "+101%"}}
+    ],
+    "obsidian-crystal": [
+        {"name": "Inferno Bat", "rarity": "Common", "chance": "50% chance", "boosts": {"Coins": "+16%", "Diamonds": "+19%", "Health": "+16%"}},
+        {"name": "Heaven Bat", "rarity": "Rare", "chance": "28% chance", "boosts": {"Muscle": "+24%", "Diamonds": "+29%", "Health": "+24%", "Damage": "+24%"}},
+        {"name": "Ancient Dragon", "rarity": "Epic", "chance": "14% chance", "boosts": {"Coins": "+36%", "Diamonds": "+43%", "Health": "+36%", "Damage": "+36%"}},
+        {"name": "Aurora Phoenix", "rarity": "Legendary", "chance": "6% chance", "boosts": {"Muscle": "+52%", "Coins": "+52%", "Diamonds": "+62%", "Health": "+52%", "Damage": "+52%", "Fame": "+31%"}},
+        {"name": "Storm Golem", "rarity": "Mythic", "chance": "1.85% chance", "boosts": {"Muscle": "+73%", "Coins": "+73%", "Diamonds": "+87%", "Health": "+73%", "Damage": "+73%", "Fame": "+44%"}},
+        {"name": "Forest Spirit", "rarity": "Nova", "chance": "0.15% chance", "boosts": {"Muscle": "+105%", "Coins":"+105%", "Diamonds": "+126%", "Health": "+105%", "Damage": "+105%", "Fame": "+63%"}},
+        {"name": "Manticore", "rarity": "Secret", "chance": "0.025% chance", "boosts": {"Muscle": "+323%", "Coins":"+323%", "Diamonds": "+388%", "Health": "+323%", "Damage": "+323%", "Fame": "+194%", "Bloodline": "+161%"}},
+        {"name": "Dragon Of Eternity", "rarity": "Apex", "chance": "0.005% chance", "boosts": {"Muscle": "+420%", "Coins":"+420%", "Diamonds": "+504%", "Health": "+420%", "Damage": "+420%", "Fame": "+252%", "Bloodline": "+210%"}}
+    ],
+    "heaven-crystal": [
+        {"name": "Super Toxic Golem", "rarity": "Common", "chance": "52% chance", "boosts": {"Coins": "+26%", "Diamonds": "+31%", "Health": "+26%", "Damage": "+26%"}},
+        {"name": "Demon", "rarity": "Rare", "chance": "27% chance", "boosts": {"Muscle": "+39%", "Diamonds": "+47%", "Health": "+39%", "Damage": "+39%", "Fame": "+23%"}},
+        {"name": "Fallen Angel", "rarity": "Epic", "chance": "14% chance", "boosts": {"Muscle": "+57%", "Coins": "+57%", "Diamonds": "+68%", "Health": "+57%", "Damage": "+57%", "Fame": "+34%"}},
+        {"name": "Mega Pegasus", "rarity": "Legendary", "chance": "5.5% chance", "boosts": {"Muscle": "+83%", "Coins": "+83%", "Diamonds": "+99%", "Health": "+83%", "Damage": "+83%", "Fame": "+50%", "Bloodline": "+41%"}},
+        {"name": "Solar Dragon", "rarity": "Mythic", "chance": "1.4% chance", "boosts": {"Muscle": "+116%", "Coins": "+116%", "Diamonds": "+140%", "Health": "+116%", "Damage": "+116%", "Fame": "+70%", "Bloodline": "+58%"}},
+        {"name": "Radiant Angel", "rarity": "Nova", "chance": "0.1% chance", "boosts": {"Muscle": "+168%", "Coins":"+168%", "Diamonds": "+202%", "Health": "+168%", "Damage": "+168%", "Fame": "+101%", "Bloodline": "+84%"}},
+        {"name": "Immortal Cerberus", "rarity": "Secret", "chance": "0.02% chance", "boosts": {"Muscle": "+517%", "Coins":"+517%", "Diamonds": "+620%", "Health": "+517%", "Damage": "+517%", "Fame": "+310%", "Bloodline": "+258%"}},
+        {"name": "Leviathan", "rarity": "Apex", "chance": "0.004% chance", "boosts": {"Muscle": "+672%", "Coins":"+672%", "Diamonds": "+806%", "Health": "+672%", "Damage": "+672%", "Fame": "+403%", "Bloodline": "+336%"}}
+    ],
+    "death-crystal": [
+        {"name": "Cerberus", "rarity": "Common", "chance": "54% chance", "boosts": {"Coins": "+41%", "Diamonds": "+50%", "Health": "+41%", "Damage": "+41%"}},
+        {"name": "Infernal Viper", "rarity": "Rare", "chance": "27% chance", "boosts": {"Muscle": "+62%", "Diamonds": "+74%", "Health": "+62%", "Damage": "+62%", "Fame": "+37%"}},
+        {"name": "Master Phantom", "rarity": "Epic", "chance": "13% chance", "boosts": {"Muscle": "+91%", "Coins": "+91%", "Diamonds": "+109%", "Health": "+91%", "Damage": "+91%", "Fame": "+55%"}},
+        {"name": "Forggoten Beast", "rarity": "Legendary", "chance": "5% chance", "boosts": {"Muscle": "+132%", "Coins": "+132%", "Diamonds": "+159%", "Health": "+132%", "Damage": "+132%", "Fame": "+79%", "Bloodline": "+66%"}},
+        {"name": "Inferno Knight", "rarity": "Mythic", "chance": "1% chance", "boosts": {"Muscle": "+186%", "Coins": "+186%", "Diamonds": "+223%", "Health": "+186%", "Damage": "+186%", "Fame": "+112%", "Bloodline": "+93%"}},
+        {"name": "God Slayer", "rarity": "Nova", "chance": "0.7% chance", "boosts": {"Muscle": "+269%", "Coins":"+269%", "Diamonds": "+322%", "Health": "+269%", "Damage": "+269%", "Fame": "+161%", "Bloodline": "+134%"}},
+        {"name": "Ruler Of Souls", "rarity": "Secret", "chance": "0.015% chance", "boosts": {"Muscle": "+827%", "Coins":"+827%", "Diamonds": "+992%", "Health": "+827%", "Damage": "+827%", "Fame": "+496%", "Bloodline": "+413%"}},
+        {"name": "The God Of Dead", "rarity": "Apex", "chance": "0.003% chance", "boosts": {"Muscle": "+1075%", "Coins":"+1075%", "Diamonds": "+1290%", "Health": "+1075%", "Damage": "+1075%", "Fame": "+645%", "Bloodline": "+537%"}}
+    ],
+    "astral-crystal": [
+        {"name": "Legendary Spirit", "rarity": "Common", "chance": "56% chance", "boosts": {"Coins": "+66%", "Diamonds": "+79%", "Health": "+66%", "Damage": "+66%"}},
+        {"name": "Heavenly Beast", "rarity": "Rare", "chance": "26% chance", "boosts": {"Muscle": "+99%", "Diamonds": "+119%", "Health": "+99%", "Damage": "+99%", "Fame": "+60%"}},
+        {"name": "Winged Viper", "rarity": "Epic", "chance": "12.5% chance", "boosts": {"Muscle": "+146%", "Coins": "+146%", "Diamonds": "+175%", "Health": "+146%", "Damage": "+146%", "Fame": "+87%"}},
+        {"name": "Aurora Divinity", "rarity": "Legendary", "chance": "4.6% chance", "boosts": {"Muscle": "+212%", "Coins": "+212%", "Diamonds": "+254%", "Health": "+212%", "Damage": "+212%", "Fame": "+127%", "Bloodline": "+106%"}},
+        {"name": "Phoenix Of Divinity", "rarity": "Mythic", "chance": "0.85% chance", "boosts": {"Muscle": "+298%", "Coins": "+298%", "Diamonds": "+357%", "Health": "+298%", "Damage": "+298%", "Fame": "+179%", "Bloodline": "+149%"}},
+        {"name": "Deity Of Virtude", "rarity": "Nova", "chance": "0.5% chance", "boosts": {"Muscle": "+430%", "Coins":"+430%", "Diamonds": "+516%", "Health": "+430%", "Damage": "+430%", "Fame": "+258%", "Bloodline": "+215%"}},
+        {"name": "The Demigod", "rarity": "Secret", "chance": "0.012% chance", "boosts": {"Muscle": "+1323%", "Coins":"+1323%", "Diamonds": "+1587%", "Health": "+1323%", "Damage": "+1323%", "Fame": "+794%", "Bloodline": "+661%"}},
+        {"name": "The God", "rarity": "Apex", "chance": "0.0025% chance", "boosts": {"Muscle": "+1720%", "Coins":"+1720%", "Diamonds": "+2064%", "Health": "+1720%", "Damage": "+1720%", "Fame": "+1032%", "Bloodline": "+860%"}}
+    ],
+    "colapse-crystal": [
+        {"name": "Corona Drake", "rarity": "Common", "chance": "58% chance", "boosts": {"Coins": "+106%", "Diamonds": "+127%", "Health": "+106%", "Damage": "+106%", "Fame": "+63%"}},
+        {"name": "Super Scorpion", "rarity": "Rare", "chance": "25% chance", "boosts": {"Muscle": "+159%", "Diamonds": "+190%", "Health": "+159%", "Damage": "+159%", "Fame": "+95%", "Bloodline": "+79%"}},
+        {"name": "Super Hydra", "rarity": "Epic", "chance": "12% chance", "boosts": {"Muscle": "+233%", "Coins": "+233%", "Diamonds": "+279%", "Health": "+233%", "Damage": "+233%", "Fame": "+140%", "Bloodline": "+116%"}},
+        {"name": "Mini Titan", "rarity": "Legendary", "chance": "4.25% chance", "boosts": {"Muscle": "+339%", "Coins": "+339%", "Diamonds": "+406%", "Health": "+339%", "Damage": "+339%", "Fame": "+203%", "Bloodline": "+169%"}},
+        {"name": "Blessed Monster", "rarity": "Mythic", "chance": "0.72% chance", "boosts": {"Muscle": "+476%", "Coins": "+476%", "Diamonds": "+571%", "Health": "+476%", "Damage": "+476%", "Fame": "+286%", "Bloodline": "+238%"}},
+        {"name": "The Original Angel", "rarity": "Nova", "chance": "0.03% chance", "boosts": {"Muscle": "+688%", "Coins":"+688%", "Diamonds": "+825%", "Health": "+688%", "Damage": "+688%", "Fame": "+413%", "Bloodline": "+344%"}},
+        {"name": "The Original Demon", "rarity": "Secret", "chance": "0.01% chance", "boosts": {"Muscle": "+2117%", "Coins":"+2117%", "Diamonds": "+2540%", "Health": "+2117%", "Damage": "+2117%", "Fame": "+1270%", "Bloodline": "+1058%"}},
+        {"name": "The Fusion Of Deities", "rarity": "Apex", "chance": "0.002% chance", "boosts": {"Muscle": "+2752%", "Coins":"+2752%", "Diamonds": "+3302%", "Health": "+2752%", "Damage": "+2752%", "Fame": "+1651%", "Bloodline": "+1376%"}}
+    ]
+}

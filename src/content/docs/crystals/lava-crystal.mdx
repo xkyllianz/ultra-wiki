@@ -5,13 +5,12 @@ sidebar:
     hidden: true
 ---
 
-import PetGrid from '../../../components/PetGrid.astro';
-import PetCard from '../../../components/PetCard.astro';
+import PetList from '../../../components/PetList.astro';
 
 <img
     src="/images/crystals/LavaCrystal.png"
     alt="Lava Crystal"
-    width="240"
+    width="210"
     style={{ float: 'right', margin: '0 0 1rem 1.5rem' }}
 />
 
@@ -19,3 +18,4 @@ It is found in the **Sakura Valley** and costs **450K Diamonds**.
 
 ### Pets
 
+<PetList crystal="lava-crystal" />

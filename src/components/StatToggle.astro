@@ -1,0 +1,35 @@
+<div class="not-content">
+    <button type="button" class="stat-toggle">Show as x</button>
+</div>
+
+<style>
+    .stat-toggle {
+        padding: 0.3rem 0.8rem;
+        border: 1px solid var(--sl-color-gray-5);
+        border-radius: 999px;
+        background: var(--sl-color-gray-6);
+        color: var(--sl-color-white);
+        cursor: pointer;
+    }
+</style>
+
+<script>
+    const buttons = document.querySelectorAll('.stat-toggle');
+    let mult = false;
+    try { mult = localStorage.getItem('statMode') === 'mult'; } catch {}
+
+    function render() {
+        document.querySelectorAll<HTMLElement>('[data-mult]').forEach((el) => {
+            el.textContent = (mult ? el.dataset.mult : el.dataset.percent) ?? '';
+        });
+        buttons.forEach((b) => (b.textContent = mult ? 'Show as %' : 'Show as x'));
+    }
+
+    buttons.forEach((b) => 
+        b.addEventListener('click', () => {
+            mult = !mult;
+            try { localStorage.setItem('statMode', mult ? 'mult' : 'percent'); } catch {}
+            render();
+        })
+    )
+</script>
