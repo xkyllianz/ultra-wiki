@@ -15,11 +15,13 @@
 
 <script>
     const buttons = document.querySelectorAll('.stat-toggle');
-    let mult = false;
-    try { mult = localStorage.getItem('statMode') === 'mult'; } catch {}
 
-    function render() {
-        document.querySelectorAll<HTMLElement>('[data-mult]').forEach((el) => {
+    function isMult() {
+        try { return localStorage.getItem('statMode') === 'mult'; } catch { return false; }
+    }
+
+    function render(mult: boolean) {
+        document.querySelectorAll<HTMLElement>('[data-mult').forEach((el) => {
             el.textContent = (mult ? el.dataset.mult : el.dataset.percent) ?? '';
         });
         buttons.forEach((b) => (b.textContent = mult ? 'Show as %' : 'Show as x'));
@@ -27,9 +29,12 @@
 
     buttons.forEach((b) => 
         b.addEventListener('click', () => {
-            mult = !mult;
+            const mult = b.textContent?.trim() === 'Show as x';
             try { localStorage.setItem('statMode', mult ? 'mult' : 'percent'); } catch {}
-            render();
+            render(mult);
         })
-    )
+    );
+
+    window.addEventListener('pageshow', () => render(isMult()));
+    render(isMult());
 </script>
