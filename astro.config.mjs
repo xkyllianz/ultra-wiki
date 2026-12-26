@@ -7,7 +7,7 @@ export default defineConfig({
 	site: 'https://ultra-wiki.pages.dev',
 	integrations: [
 		starlight({
-			title: 'Ultra',
+			title: 'Ultra Wiki',
 			favicon: '/favicon.png',
 			tableOfContents: false,
 			customCss: ['./src/styles/custom.css'],
