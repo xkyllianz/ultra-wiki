@@ -8,6 +8,7 @@ export default defineConfig({
 	integrations: [
 		starlight({
 			title: 'Ultra',
+			favicon: '/favicon.png',
 			tableOfContents: false,
 			customCss: ['./src/styles/custom.css'],
 			sidebar: [
