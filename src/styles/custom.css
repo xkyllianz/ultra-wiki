@@ -1,6 +1,15 @@
-.s1-markdown-content table img {
+.sl-markdown-content table img {
     width: 48px;
     height: 48px;
     object-fit: contain;
     margin: 0;
+}
+
+@media (max-width: 50rem) {
+    .sl-markdown-content img[src^="/images/crystals"] {
+        float: none !important;
+        display: block;
+        width: 160px;
+        margin: 0 auto 1.5rem !important;
+    }
 }
