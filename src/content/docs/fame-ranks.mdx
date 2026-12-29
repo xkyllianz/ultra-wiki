@@ -1,0 +1,21 @@
+---
+title: Fame Ranks
+description: All fame ranks and the fame needed to reach them
+sidebar:
+    badge: New
+---
+
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+import FameTable from '../../components/FameTable.astro';
+
+Your fame decides your rank. Positive fame gives you a hero rank, while negative fame gives you a villain rank. Fame also gives a small coin multiplier.
+
+<Tabs>
+    <TabItem label="Hero">
+        <FameTable side="hero" />
+    </TabItem>
+
+    <TabItem label="Villain">
+        <FameTable side="villain" />
+    </TabItem>
+</Tabs>

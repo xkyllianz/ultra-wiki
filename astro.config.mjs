@@ -14,6 +14,7 @@ export default defineConfig({
 			sidebar: [
 				{ slug: 'crystals' },
 				{ slug: 'worlds' },
+				{ slug: 'fame-ranks' },
 			],
 		}),
 	],

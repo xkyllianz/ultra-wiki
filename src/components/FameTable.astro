@@ -1,0 +1,66 @@
+---
+import ranks from '../data/fame-ranks.json';
+
+interface Props {
+  side: 'hero' | 'villain';
+}
+
+const { side } = Astro.props;
+const sign = side === 'villain' ? '-' : '';
+
+const gradient = (color: string, outlineColor: string) => {
+  const shown = color === '#000000' ? outlineColor : color;
+  return `linear-gradient(90deg, ${shown.includes(',') ? shown : `${shown}, ${shown}`})`;
+};
+---
+
+<table class="fame-table">
+  <thead>
+    <tr><th>Rank</th><th>Fame needed</th></tr>
+  </thead>
+  <tbody>
+    {ranks.map((rank) => {
+      const { name, color, outlineColor } = rank[side];
+      return (
+        <tr>
+          <td>
+            <span class="name" style={`background-image: ${gradient(color, outlineColor)}`}>{name}</span>
+          </td>
+          <td class="amount">
+            {rank.fame === '0' ? '0' : sign + rank.fame}
+            <img src="/images/stats/fame.png" alt="Fame" />
+          </td>
+        </tr>
+      );
+    })}
+  </tbody>
+</table>
+
+<style>
+  .fame-table {
+    display: table;
+    width: 100%;
+  }
+  .fame-table th:last-child,
+  .amount {
+    text-align: end;
+    white-space: nowrap;
+  }
+  .fame-table td {
+    vertical-align: middle;
+  }
+  .fame-table img {
+    display: inline-block;
+    width: 22px !important;
+    height: 22px !important;
+    object-fit: contain;
+    margin: 0 0 0 0.4rem !important;
+    vertical-align: middle;
+  }
+  .name {
+    font-weight: 700;
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+  }
+</style>
