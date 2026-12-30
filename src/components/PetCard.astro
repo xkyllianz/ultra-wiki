@@ -13,7 +13,7 @@ const { name, rarity, chance, boosts, icon } = Astro.props;
 const src = icon ?? `/images/pets/${name.toLowerCase().replace(/\s+/g, '')}.png`
 const colors: Record<string, string> = {
     common: '#9ca3af', rare: '#3b82f6', epic: '#a855f7', legendary: '#f59e0b',
-    mythic: '#ec4899', nova: '#38bdf8', secret: '#0a0a0e', apex: '#A93E19' , exclusive: '#2dd4bf'
+    mythic: '#ec4899', nova: '#38bdf8', secret: '#0a0a0e', apex: '#a93e19', zenith: '#f6d8d5', exclusive: '#2dd4bf'
 };
 const color = colors[rarity?.toLowerCase() ?? 'common'] ?? colors.common;
 const toMult = (v: string) =>

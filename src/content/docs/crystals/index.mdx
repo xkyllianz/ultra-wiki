@@ -1,9 +1,12 @@
 ---
 title: Crystals
 description: A guide about crystals and its pets
+sidebar:
+    badge: New
 ---
 
 import { CardGrid, LinkCard } from '@astrojs/starlight/components';
+export const gem = '<img src="/images/stats/diamonds.png" alt="Diamonds icon" style="display:inline;width:1.1em;height:1.1em;vertical-align:text-bottom;margin:0" />';
 
 Crystals are the main way to get pets. Opening one costs diamonds, and what you get depends
 on the crystal, since each has its own pool of pets. Every world has its own crystals, so you'll
@@ -18,14 +21,15 @@ unlock better ones as you progress.
 ### World Crystals
 
 <CardGrid>
-    <LinkCard title="Crystal" description="Main World - 25 Diamonds" href="/crystals/crystal" />
-    <LinkCard title="Blue Crystal" description="Frozen Glacier - 2 500 Diamonds" href="/crystals/blue-crystal" />
-    <LinkCard title="Lava Crystal" description="Sakura Valley - 450K Diamonds" href="/crystals/lava-crystal" />
-    <LinkCard title="Ruby Crystal" description="Golden Dunes - 29.87M Diamonds" href="/crystals/ruby-crystal" />
-    <LinkCard title="Emerald Crystal" description="Autumn Hollow - placeholder" href="/crystals/emerald-crystal" />
-    <LinkCard title="Obsidian Crystal" description="Fungal Hollow - placeholder" href="/crystals/obsidian-crystal" />
-    <LinkCard title="Heaven Crystal" description="Inferno Caldera - placeholder" href="/crystals/heaven-crystal" />
-    <LinkCard title="Death Crystal" description="Phantom Necropolis - placeholder" href="/crystals/death-crystal" />
-    <LinkCard title="Astral Crystal" description="Astral Sanctum - placeholder" href="/crystals/astral-crystal" />
-    <LinkCard title="Colapse Crystal" description="Solar Dominion - placeholder" href="/crystals/colapse-crystal" />
+    <LinkCard title="Crystal" description={`Main World - 25 ${gem}`} href="/crystals/crystal" />
+    <LinkCard title="Blue Crystal" description={`Frozen Glacier - 2 500 ${gem}`} href="/crystals/blue-crystal" />
+    <LinkCard title="Lava Crystal" description={`Sakura Valley - 450K ${gem}`} href="/crystals/lava-crystal" />
+    <LinkCard title="Ruby Crystal" description={`Golden Dunes - 29.87M ${gem}`} href="/crystals/ruby-crystal" />
+    <LinkCard title="Emerald Crystal" description={`Autumn Hollow - 1.65T ${gem}`} href="/crystals/emerald-crystal" />
+    <LinkCard title="Obsidian Crystal" description={`Fungal Hollow - 39.02Qi ${gem}`} href="/crystals/obsidian-crystal" />
+    <LinkCard title="Heaven Crystal" description={`Inferno Caldera - 88.76Sp ${gem}`} href="/crystals/heaven-crystal" />
+    <LinkCard title="Death Crystal" description={`Phantom Necropolis - 2.5Ud ${gem}`} href="/crystals/death-crystal" />
+    <LinkCard title="Astral Crystal" description={`Astral Sanctum - 400Vg ${gem}`} href="/crystals/astral-crystal" />
+    <LinkCard title="Colapse Crystal" description={`Solar Dominion - 1.2Notg ${gem}`} href="/crystals/colapse-crystal" />
+    <LinkCard title="Aurora Crystal" description={`Aurora Citadel - 85.5Qasxg ${gem}`} href="/crystals/aurora-crystal" />
 </CardGrid>

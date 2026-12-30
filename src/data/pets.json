@@ -99,5 +99,16 @@
         {"name": "The Original Angel", "rarity": "Nova", "chance": "0.03% chance", "boosts": {"Muscle": "+688%", "Coins":"+688%", "Diamonds": "+825%", "Health": "+688%", "Damage": "+688%", "Fame": "+413%", "Bloodline": "+344%"}},
         {"name": "The Original Demon", "rarity": "Secret", "chance": "0.01% chance", "boosts": {"Muscle": "+2117%", "Coins":"+2117%", "Diamonds": "+2540%", "Health": "+2117%", "Damage": "+2117%", "Fame": "+1270%", "Bloodline": "+1058%"}},
         {"name": "The Fusion Of Deities", "rarity": "Apex", "chance": "0.002% chance", "boosts": {"Muscle": "+2752%", "Coins":"+2752%", "Diamonds": "+3302%", "Health": "+2752%", "Damage": "+2752%", "Fame": "+1651%", "Bloodline": "+1376%"}}
+    ],
+    "aurora-crystal": [
+        {"name": "Jade Reaper", "rarity": "Common", "chance": "59% chance", "boosts": {"Coins": "+169%", "Diamonds": "+203%", "Health": "+169%", "Damage": "+169%", "Fame": "+102%"}},
+        {"name": "Frost Tyrant", "rarity": "Rare", "chance": "24% chance", "boosts": {"Muscle": "+254%", "Diamonds": "+305%", "Health": "+254%", "Damage": "+254%", "Fame": "+152%", "Bloodline": "+127%"}},
+        {"name": "Magma Maw", "rarity": "Epic", "chance": "11.5% chance", "boosts": {"Muscle": "+373%", "Coins": "+373%", "Diamonds": "+447%", "Health": "+373%", "Damage": "+373%", "Fame": "+224%", "Bloodline": "+186%"}},
+        {"name": "Prism Wraith", "rarity": "Legendary", "chance": "3.9% chance", "boosts": {"Muscle": "+542%", "Coins": "+542%", "Diamonds": "+650%", "Health": "+542%", "Damage": "+542%", "Fame": "+325%", "Bloodline": "+271%"}},
+        {"name": "Dawn Herald", "rarity": "Mythic", "chance": "0.58% chance", "boosts": {"Muscle": "+762%", "Coins": "+762%", "Diamonds": "+914%", "Health": "+762%", "Damage": "+762%", "Fame": "+457%", "Bloodline": "+381%"}},
+        {"name": "Dusk Devourer", "rarity": "Nova", "chance": "0.02% chance", "boosts": {"Muscle": "+1101%", "Coins":"+1101%", "Diamonds": "+1321%", "Health": "+1101%", "Damage": "+1101%", "Fame": "+660%", "Bloodline": "+550%"}},
+        {"name": "Eclipse Oni", "rarity": "Secret", "chance": "0.008% chance", "boosts": {"Muscle": "+3386%", "Coins":"+3386%", "Diamonds": "+4064%", "Health": "+3386%", "Damage": "+3386%", "Fame": "+2032%", "Bloodline": "+1693%"}},
+        {"name": "Heaven's Bane", "rarity": "Apex", "chance": "0.0015% chance", "boosts": {"Muscle": "+4402%", "Coins":"+4402%", "Diamonds": "+5283%", "Health": "+4402%", "Damage": "+4402%", "Fame": "+2641%", "Bloodline": "+2201%"}},
+        {"name": "The Last Star", "rarity": "Zenith", "chance": "0.00015% chance", "boosts": {"Muscle": "+6604%", "Coins":"+6604%", "Diamonds": "+7924%", "Health": "+6604%", "Damage": "+6604%", "Fame": "+3962%", "Bloodline": "+3302%"}}
     ]
 }
